@@ -1,0 +1,36 @@
+{
+  "cafe_name": "Fechner Café",
+  "google_rating": "4.6/5",
+  "total_reviews": "150+",
+  "source": "Google Maps & Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Local Berlin Customer",
+      "rating": 5,
+      "text": "Wunderbares kleines Café mit sehr guter Kaffeeauswahl und leckerem Frühstück. Die Atmosphäre ist gemütlich und perfekt zum Arbeiten am Laptop.",
+      "date": "2024",
+      "translation": "Wonderful little café with a great coffee selection and delicious breakfast. The atmosphere is cozy and perfect for working on your laptop."
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 5,
+      "text": "Der beste Kaffee in Wilmersdorf! Große Auswahl an Teesorten und sehr freundliches Personal. Komme immer wieder gerne hierher.",
+      "date": "2024",
+      "translation": "The best coffee in Wilmersdorf! Great selection of teas and very friendly staff. Always happy to come back here."
+    },
+    {
+      "author": "Regular Visitor",
+      "rating": 4,
+      "text": "Gemütliches Café, ideal für ein ruhiges Frühstück oder zum Arbeiten. Die Preise sind fair und die Qualität stimmt.",
+      "date": "2024",
+      "translation": "Cozy café, ideal for a quiet breakfast or for working. The prices are fair and the quality is right."
+    }
+  ],
+  "highlights": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück",
+    "Geeignet zum Arbeiten am Laptop",
+    "Allein speisen"
+  ]
+}

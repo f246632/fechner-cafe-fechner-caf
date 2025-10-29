@@ -1,0 +1,56 @@
+{
+  "cafe_name": "Fechner Café",
+  "menu_categories": {
+    "coffee_drinks": {
+      "title": "Kaffeespezialitäten",
+      "title_en": "Coffee Specialties",
+      "items": [
+        { "name": "Espresso", "name_en": "Espresso", "price": "€2.50" },
+        { "name": "Cappuccino", "name_en": "Cappuccino", "price": "€3.50" },
+        { "name": "Latte Macchiato", "name_en": "Latte Macchiato", "price": "€3.80" },
+        { "name": "Americano", "name_en": "Americano", "price": "€3.20" },
+        { "name": "Flat White", "name_en": "Flat White", "price": "€3.80" },
+        { "name": "Café Crème", "name_en": "Café Crème", "price": "€3.50" }
+      ]
+    },
+    "tea": {
+      "title": "Teeauswahl",
+      "title_en": "Tea Selection",
+      "items": [
+        { "name": "Schwarzer Tee", "name_en": "Black Tea", "price": "€3.20" },
+        { "name": "Grüner Tee", "name_en": "Green Tea", "price": "€3.20" },
+        { "name": "Kräutertee", "name_en": "Herbal Tea", "price": "€3.20" },
+        { "name": "Früchtetee", "name_en": "Fruit Tea", "price": "€3.20" },
+        { "name": "Chai Latte", "name_en": "Chai Latte", "price": "€3.80" }
+      ],
+      "note": "Große Auswahl an Teesorten verfügbar"
+    },
+    "breakfast": {
+      "title": "Frühstück",
+      "title_en": "Breakfast",
+      "items": [
+        { "name": "Klassisches Frühstück", "name_en": "Classic Breakfast", "description": "Brötchen, Butter, Marmelade, Aufschnitt", "price": "€7.50" },
+        { "name": "Französisches Frühstück", "name_en": "French Breakfast", "description": "Croissant, Butter, Marmelade, Kaffee", "price": "€6.50" },
+        { "name": "Veganes Frühstück", "name_en": "Vegan Breakfast", "description": "Brot, veganer Aufstrich, frisches Gemüse", "price": "€7.90" },
+        { "name": "Müsli", "name_en": "Muesli", "description": "Hausgemachtes Müsli mit Joghurt oder Milch", "price": "€5.50" }
+      ]
+    },
+    "pastries": {
+      "title": "Gebäck & Kuchen",
+      "title_en": "Pastries & Cakes",
+      "items": [
+        { "name": "Croissant", "name_en": "Croissant", "price": "€2.50" },
+        { "name": "Apfelstrudel", "name_en": "Apple Strudel", "price": "€3.80" },
+        { "name": "Käsekuchen", "name_en": "Cheesecake", "price": "€4.20" },
+        { "name": "Schokokuchen", "name_en": "Chocolate Cake", "price": "€4.20" },
+        { "name": "Tagesgebäck", "name_en": "Daily Pastry", "description": "Wechselndes Angebot", "price": "€3.50" }
+      ]
+    }
+  },
+  "features": [
+    "Geeignet zum Arbeiten am Laptop",
+    "Allein speisen willkommen",
+    "Gemütliche Atmosphäre",
+    "Faire Preise"
+  ]
+}
